@@ -1,0 +1,367 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,interactive-widget=resizes-content"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#082436"><title>چێرگ • اینترنتی</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061e2c;color:#edf8fa;font:15px/1.8 Tahoma,Arial,sans-serif;--a:#67e1be;--d:#abc6d1;--line:#274657;--b:#102f41}main{margin:auto;max-width:1060px;padding:20px}header,.row{display:flex;align-items:center;gap:10px}header{margin:0 0 20px}h1,h2,h3,p{margin:0}h1{font-size:23px}h2{font-size:20px}small,.hint{font-size:13px;line-height:1.85;color:var(--d)}.grow{flex:1;min-width:0}button,input,textarea{font:inherit;border-radius:14px;color:inherit;min-width:0}button{cursor:pointer;border:1px solid #305366;background:#183d50;padding:8px 14px;min-height:44px;font-weight:bold}button:hover{filter:brightness(1.17)}button:disabled{opacity:.5;cursor:default}button:active{transform:scale(.98)}.primary{background:var(--a);border:0;color:#052d31}.danger{color:#ffb2a4}.muted{color:var(--d)}input,textarea{width:100%;padding:11px 14px;background:#071e2c;border:1px solid #3b6074;outline-color:var(--a)}input::placeholder,textarea::placeholder{color:#96adbc}input[type=checkbox]{width:20px;height:20px;accent-color:var(--a);flex:none}label{display:block;margin:14px 0 5px}.card,dialog{border:1px solid var(--line);border-radius:24px;background:var(--b);padding:21px;color:inherit}.box{max-width:470px;margin:4vh auto 0}#join{box-shadow:0 15px 60px #0002}.wide{width:100%;margin-top:15px}.hero{text-align:center;padding:0 0 10px}.mark{color:var(--a);font-size:13px}#emblem{height:48px;width:48px}.hero svg{width:122px;height:122px;margin:0 auto;display:block}.chip{padding:5px 12px;font-size:12px;border:1px solid #365466;border-radius:20px;color:#ffc88f}.chip.live{color:var(--a);background:#113f42}.note{color:#ffcc8f;font-size:13px}#warn{margin-top:10px}#board{display:grid;grid-template-columns:305px 1fr;gap:14px;min-height:440px;height:calc(100dvh - 150px)}#board.mom{display:block;max-width:530px;height:auto;margin:auto}.mom #chat,.mom #share,.mom #hostOption,.mom #draftOption,.mom #turnOption{display:none}#side{display:flex;flex-direction:column;overflow:auto;padding:16px}.numbers{display:flex;align-items:center;justify-content:space-evenly;padding:15px 0;background:#0b2434;border-radius:17px}.numbers div{display:flex;flex-direction:column;align-items:center;flex:1}.numbers div+div{border-right:1px solid var(--line)}.numbers b{font-size:32px;font-weight:500;line-height:1.2;color:var(--a)}#peers{margin:10px 0;flex:1}.person{display:flex;align-items:center;text-align:right;border:0;width:100%;gap:10px;background:transparent;padding:9px 4px;overflow-wrap:anywhere}.person.current{background:#214a5a}.avatar{display:grid;place-items:center;min-width:40px;height:40px;background:#1a5355;color:var(--a);border-radius:50%}.person small{display:block;font-weight:400}.person em{border-radius:50%;background:#66e8be;width:9px;height:9px;margin-left:5px}.person.off em{background:#74909c}.person i{font-size:12px;color:#ffc37c}.divider{border-top:1px solid var(--line);margin:12px 0}#chat{display:flex;flex-direction:column;overflow:hidden}#log{flex:1;overflow:auto;display:flex;flex-direction:column;padding:8px 0;gap:10px;min-height:100px}#empty{margin:auto;text-align:center;max-width:350px}#empty svg{width:110px}.bubble{align-self:flex-start;background:#155350;border-radius:17px 17px 4px 17px;max-width:85%;padding:9px 14px;overflow-wrap:anywhere;white-space:pre-wrap}.bubble.other{background:#203e54;align-self:flex-end;border-radius:17px 17px 17px 4px}.bubble small{display:block;font-size:11px}#compose{align-items:flex-end;gap:6px}textarea{height:48px;resize:none;line-height:1.5}#draft{font-size:13px;color:#ffd48b;white-space:pre-wrap;max-height:80px;overflow:auto}#hint{margin:10px 0}#foot{text-align:center;font-size:12px;color:var(--d);margin:15px 0}dialog{width:calc(100% - 28px);max-width:485px;max-height:88dvh;overflow:auto}dialog::backdrop{background:#000b}#code{letter-spacing:1px;direction:ltr;font:16px monospace;text-align:center}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#fff1ca;color:#092636;padding:12px;border-radius:12px;width:max-content;max-width:92%;z-index:20}#back{display:none}#roomKey{direction:ltr;text-align:center;font:16px monospace}#videos{position:relative;text-align:center;background:#061927;border-radius:15px}video{max-width:100%;height:35vh;object-fit:contain}#local{position:absolute;left:7px;bottom:7px;width:27%;height:30%;border-radius:10px}a{color:var(--a)}[hidden]{display:none!important}#chooser{display:none}#dialbar button{padding:6px 9px}#task{color:var(--a);margin-top:10px}summary{cursor:pointer;color:var(--a)}.tight{font-size:12px}
+@media(max-width:700px){main{padding:12px}header{margin-bottom:12px;gap:7px}h1{font-size:19px}header small{font-size:11px}.card,dialog{padding:15px;border-radius:19px}#board{display:block;height:auto;min-height:0}.box{margin-top:6px}.hero svg{width:90px;height:90px}#board:not(.talk) #chat,#board.talk #side{display:none}#board.talk #chat{height:calc(100dvh - 105px);min-height:290px}#back{display:block}#emblem{width:40px;height:40px}#profile{padding:6px 10px}#board.talk+#foot{display:none}#dialbar{gap:5px;flex-wrap:wrap}#dialbar button{font-size:13px}#compose button{padding:8px 10px}#nameLine{font-size:13px}#hint{font-size:12px}#status{font-size:11px;padding:4px 8px}#log{min-height:30px}}
+</style></head><body>
+<svg style="display:none"><symbol id="bird" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#174253"/><path d="M14 29Q39 31 53 48Q64 32 76 45L88 45L76 51Q64 78 40 66L19 74L32 57Q19 46 14 29" fill="#66e7c3"/><path d="M25 39Q43 46 52 58Q36 57 25 39" fill="#15404d"/><circle cx="68" cy="46" r="2"/><path d="M58 33Q65 27 73 32M52 25Q65 15 80 25" fill="none" stroke="#ffc579" stroke-width="4" stroke-linecap="round"/></symbol></svg>
+<main><header><svg id="emblem"><use href="#bird"/></svg><div class="grow"><h1>چێرگ</h1><small id="brand">آزادانه به هم نزدیک‌تر</small></div><span id="status" class="chip">قطع</span><button id="profile" hidden>تنظیمات</button></header>
+<section id="join" class="card box"><div class="hero"><svg><use href="#bird"/></svg><h2 id="greeting">ورود به گروه اینترنتی</h2><p class="hint" id="intro">کد مشترک را از گوشی آنتن مادر بگیرید.</p></div>
+<label for="alias">نام نمایشی</label><input id="alias" autocomplete="off" maxlength="24" placeholder="نامی برای این دستگاه">
+<label for="code">کد خصوصی گروه</label><input id="code" maxlength="48" spellcheck="false" autocomplete="off" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX">
+<div class="row"><button class="wide" id="generate">ساخت گروه</button><button class="wide" id="copy">کپی کد</button></div>
+<p class="hint" style="margin-top:12px">کد را فقط به اعضای مورد اعتماد بدهید. نسخهٔ آزمایشی از سرویس عمومی EMQX برای داده‌های رمز‌شده استفاده می‌کند. برای اطلاعات حساس استفاده نکنید.</p>
+<button class="wide primary" id="go">اتصال اینترنتی</button><p id="warn" class="note" role="alert"></p></section>
+<section id="board" hidden><aside class="card" id="side">
+<div class="numbers"><div><b id="users">–</b><small>کاربر فعال</small></div><div><b id="moms">–</b><small>آنتن مادر</small></div></div>
+<p id="task"></p><small id="path"></small>
+<div class="divider"></div><b id="listTitle">اعضای گروه</b><div id="peers"></div>
+<div id="tools"><button class="wide" id="invite">مشاهدهٔ کد گروه</button><button class="wide danger" id="exit">قطع اتصال</button></div></aside>
+<section class="card" id="chat"><div class="row" id="dialbar"><button id="back">بازگشت</button><div class="grow"><b id="nameLine">پیام خصوصی</b></div><button id="voice" disabled>صدا</button><button id="video" disabled>تصویر</button></div>
+<small id="hint">یک کاربر آنلاین را انتخاب کنید.</small>
+<div id="log"><div id="empty"><svg><use href="#bird"/></svg><h2>از اینجا شروع کنید</h2><p class="hint">به گروه یکسان وصل شوید و نام دستگاه دیگر را انتخاب کنید. آنتن مادر در فهرست مخاطبان گفتگو نیست.</p></div></div>
+<div id="draft"></div><div id="compose" class="row"><button id="add" disabled aria-label="پیوست فایل">＋</button><input type="file" id="chooser"><textarea id="msg" maxlength="1800" disabled dir="auto" placeholder="پیام به مخاطب انتخابی"></textarea><button class="primary" id="send" disabled>ارسال</button></div></section></section>
+<div id="foot">چێرگ • ۲.۰ آزمایشی　 |　 فقط اینترنت</div></main>
+<dialog id="opts"><h2>تنظیمات این دستگاه</h2><p class="hint" id="who"></p><label id="draftOption" class="row"><input type="checkbox" id="typing">اشتراک متن هنگام تایپ با مخاطب</label>
+<div id="hostOption"><label class="row"><input type="checkbox" id="store">میزبانی داوطلبانهٔ پیام‌های متنی</label><p class="hint">فقط بسته‌های رمز‌شدهٔ دیگران، حداکثر ۵۰۰ کیلوبایت و ۲۴ ساعت. پس از تأیید دریافت یا انصراف پاک می‌شوند. این کار از اینترنت و فضای این دستگاه استفاده می‌کند.</p><button id="purge" class="wide">پاک کردن امانت‌ها</button></div>
+<details id="turnOption"><summary>واسطهٔ تماس TURN</summary><p class="hint">در صورت نیاز، مشخصات موقت سرویس خود را وارد کنید. فقط تا بسته شدن صفحه در حافظه می‌ماند.</p><input id="turn" dir="ltr" placeholder="turns:host:5349"><input id="tu" placeholder="نام کاربر"><input type="password" id="tp" placeholder="رمز موقت"></details>
+<p class="hint" id="diag"></p><button class="wide" id="done">بستن</button><button class="wide danger" id="forget">پاک کردن اطلاعات این دستگاه</button></dialog>
+<dialog id="inv"><h2>کد خصوصی گروه</h2><p class="hint">این کد برای پیوستن به گروه کافی است. آن را عمومی نکنید.</p><input id="roomKey" readonly><button id="copy2" class="wide primary">کپی</button><button class="wide" id="closeInv">بستن</button></dialog>
+<dialog id="ring"><h2 id="caller"></h2><p id="callInfo" class="hint"></p><div id="videos" hidden><video id="remote" autoplay playsinline></video><video id="local" autoplay muted playsinline></video></div><div class="row"><button class="primary wide" id="answer">پذیرش</button><button class="wide danger" id="hang">پایان</button></div></dialog>
+<div hidden id="toast" role="status"></div><script>'use strict';
+const $=id=>document.getElementById(id),mother=!!window.ChirgNative&&ChirgNative.isAntenna(),TE=new TextEncoder(),TD=new TextDecoder(),enc=x=>TE.encode(x),dec=x=>TD.decode(x),sub=crypto.subtle;
+const b64=x=>{let s='',b=new Uint8Array(x);for(let i=0;i<b.length;i+=16384)s+=String.fromCharCode(...b.subarray(i,i+16384));return btoa(s).replaceAll('/','_').replaceAll('+','-').replaceAll('=','')},un=s=>Uint8Array.from(atob(s.replaceAll('_','/').replaceAll('-','+')),c=>c.charCodeAt(0)),rnd=n=>crypto.getRandomValues(new Uint8Array(n)),digest=async s=>b64(await sub.digest('SHA-256',enc(s))),json=JSON.stringify;
+function cat(...arr){let out=new Uint8Array(arr.reduce((n,p)=>n+p.length,0)),off=0;for(const p of arr){out.set(p,off);off+=p.length}return out}
+function toast(s){$('toast').hidden=false;$('toast').textContent=s;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').hidden=true,4100)}
+function read(k,d){try{return JSON.parse(localStorage.getItem('c2.'+k))??d}catch{return d}}
+function save(k,v){try{localStorage.setItem('c2.'+k,json(v));return true}catch{toast('فضای ذخیره‌سازی در دسترس نیست');return false}}
+let nameMe='',group='',topic='',root,me,sk,dh,selected='',inbox={},known={},alive=new Map(),seen=new Map(),shared=new Map(),waiting=[],hosted=[],acks=[],online=false,running=false,link,serial=0,busy=false,beat,attempt=0,wake,stream,call,remoteTimer,broker=0,lastPing=0;
+let brokers=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
+const tnow=()=>Date.now(),token=()=>b64(rnd(12)),clock=t=>new Date(t).toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'});
+const fresh=k=>alive.get(k)>tnow()-34000;
+const abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+function generate(){return Array.from(rnd(28),n=>abc[n%32]).join('').match(/.{4}/g).join('-')}
+let cfg=read('login',{});$('alias').value=cfg.name||(mother?'آنتن مادر':'');$('code').value=cfg.code||(mother?generate():'');
+$('brand').textContent=mother?'آنتن مادر • اینترنتی':'کاربر • اینترنتی';
+$('generate').hidden=!mother;
+if(mother){$('greeting').textContent='راه‌اندازی آنتن مادر';$('intro').textContent='همین کد را در گوشی کاربر و لپ‌تاپ وارد کنید.';$('board').classList.add('mom');$('opts').classList.add('mom')}
+$('generate').onclick=()=>{$('code').value=generate()};
+function copy(id){let input=$(id);input.select();if(window.ChirgNative){ChirgNative.copyCode(input.value)}else if(!document.execCommand('copy'))return;$(id==='code'?'copy':'copy2').textContent='کپی شد'}
+$('copy').onclick=()=>copy('code');$('copy2').onclick=()=>copy('roomKey');
+$('invite').onclick=()=>{$('roomKey').value=group.match(/.{4}/g).join('-');$('inv').showModal()};$('closeInv').onclick=()=>$('inv').close();
+const key=k=>topic+'.'+k;
+async function keys(algorithm,uses){
+ let saved=read(key(algorithm),null),info={name:algorithm,namedCurve:'P-256'};
+ if(!saved){let pair=await sub.generateKey(info,true,uses);saved=[await sub.exportKey('jwk',pair.privateKey),b64(await sub.exportKey('raw',pair.publicKey))];if(!save(key(algorithm),saved))throw Error('storage')}
+ return [await sub.importKey('jwk',saved[0],info,false,[uses[0]]),saved[1]]
+}
+async function otherKey(who){
+ if(!shared.has(who)){
+  let pub=await sub.importKey('raw',un(known[who].ek),{name:'ECDH',namedCurve:'P-256'},false,[]);
+  let bits=await sub.deriveBits({name:'ECDH',public:pub},dh,256);
+  let hk=await sub.importKey('raw',bits,'HKDF',false,['deriveKey']);
+  shared.set(who,await sub.deriveKey({name:'HKDF',hash:'SHA-256',salt:enc(topic),info:enc('Chirg2/'+[me.id,who].sort().join('/'))},hk,{name:'AES-GCM',length:256},false,['encrypt','decrypt']))
+ }
+ return shared.get(who)
+}
+async function seal(k,o,a=''){let iv=rnd(12);return b64(cat(iv,new Uint8Array(await sub.encrypt({name:'AES-GCM',iv,additionalData:enc(a)},k,enc(json(o))))))}
+async function openBox(k,s,a=''){let x=un(s);return JSON.parse(dec(await sub.decrypt({name:'AES-GCM',iv:x.slice(0,12),additionalData:enc(a)},k,x.slice(12))))}
+async function make(kind,to,data){
+ let r={kind,id:token(),ts:tnow(),from:me.id,to,pk:me.pk,ek:me.ek},a=json(r);
+ let payload=to?await seal(await otherKey(to),data,a):data;
+ let body=json([a,payload]),sig=b64(await sub.sign({name:'ECDSA',hash:'SHA-256'},sk,enc(body)));
+ return {id:r.id,to,ts:r.ts,wire:await seal(root,[body,sig])}
+}
+function persist(){save(key('out'),waiting);save(key('relay'),hosted);save(key('acks'),acks)}
+const head=(type,body)=>{let n=body.length,h=[type];do{let v=n%128;n=Math.floor(n/128);h.push(v+(n?128:0))}while(n);return cat(new Uint8Array(h),body)};
+function field(s){let v=enc(s);return cat(Uint8Array.of(v.length>>8,v.length&255),v)}
+function write(wire){
+ if(!online||!link||link.readyState!==1||link.bufferedAmount>1800000)return false;
+ link.send(head(48,cat(field(topic),enc(wire))));return true
+}
+async function announce(kind='hi',to='',data={name:nameMe,m:mother}){if(!online)return;let r=await make(kind,to,data);write(r.wire)}
+function setStatus(s,yes=false){$('status').textContent=s;$('status').classList.toggle('live',yes);if(window.ChirgNative)ChirgNative.statusText(s)}
+function connect(){
+ if(!running)return;const gen=++serial;online=false;setStatus('اتصال…');render();
+ let s;try{s=new WebSocket(brokers[broker],['mqtt'])}catch{return retry(gen)}
+ link=s;s.binaryType='arraybuffer';
+ let timer=setTimeout(()=>{if(!online&&serial===gen)s.close()},14000),chain=Promise.resolve(),recv=0,start=0;
+ s.onopen=()=>{if(gen!==serial)return s.close();s.send(head(16,cat(field("MQTT"),Uint8Array.of(4,2,0,45),field('cg'+token()))))};
+ s.onmessage=e=>{
+  if(gen!==serial)return;
+  let b=new Uint8Array(e.data);if(b.length>1150000)return;
+  let pos=0;
+  while(pos<b.length){
+   let t=b[pos++]>>4,len=0,m=1,v;
+   do{if(pos>=b.length||m>2097152)return;v=b[pos++];len+=(v&127)*m;m*=128}while(v&128);
+   if(pos+len>b.length)return;
+   let p=b.subarray(pos,pos+len);pos+=len;
+   if(t===2){if(p[1]!==0)return s.close();s.send(head(130,cat(Uint8Array.of(0,1),field(topic),Uint8Array.of(0))))}
+   if(t===9){
+    if(p[2]!==0)return s.close();clearTimeout(timer);online=true;attempt=0;lastPing=tnow();
+    setStatus('آنلاین',true);announce();render();schedule();
+   }
+   if(t===13)lastPing=tnow();
+   if(t===3&&online&&p.length>3){
+    const size=p[0]*256+p[1];if(dec(p.slice(2,2+size))!==topic)continue;
+    if(tnow()-start>1000){start=tnow();recv=0}if(++recv>80)continue;
+    let msg=dec(p.slice(2+size));chain=chain.then(()=>serial===gen&&receive(msg)).catch(()=>{})
+   }
+  }
+ };
+ s.onclose=()=>{clearTimeout(timer);retry(gen)};s.onerror=()=>s.close()
+}
+function retry(gen){if(gen!==serial||!running)return;online=false;clearInterval(beat);setStatus('تلاش دوباره');render();attempt++;if(attempt%2===0)broker=1-broker;
+ clearTimeout(wake);wake=setTimeout(connect,Math.min(20000,1700*attempt))}
+function schedule(){
+ clearInterval(beat);beat=setInterval(()=>{
+  if(!online)return;
+  if(tnow()-lastPing>49000){link.close();return}
+  link.send(Uint8Array.of(192,0));announce();flush();render()
+ },10000);flush()
+}
+function clean(){
+ const valid=o=>o.ts>tnow()-86400000;
+ waiting=waiting.filter(valid);hosted=hosted.filter(valid);acks=acks.filter(valid);
+ for(let [k,v] of seen)if(v<tnow()-86400000)seen.delete(k);
+ for(let k of alive.keys())if(!fresh(k))alive.delete(k)
+}
+const sentAt=new Map(),pulses=new Map();
+function countUsers(){return Array.from(alive.keys()).filter(k=>fresh(k)&&!known[k].m).length+(mother?0:1)}
+function forwardPresence(who){
+ if(mother||countUsers()<10)return;
+ let peers=[me.id,...alive.keys()].filter(k=>k!==who&&(k===me.id||fresh(k)&&!known[k].m)).sort();
+ if(peers[0]!==me.id)return;
+ for(const [id,x] of pulses)if(id!==who&&fresh(id)&&tnow()-x.ts<20000)write(x.wire)
+}
+function flush(){
+ clean();persist();
+ for(const x of [...waiting,...hosted]){
+  const min=fresh(x.to)?13000:60000;if(!fresh(x.to)&&hosted.includes(x))continue;
+  if(tnow()-(sentAt.get(x.id)||0)>min&&write(x.wire))sentAt.set(x.id,tnow())
+ }
+}
+function keep(){save(key('peers'),known)}
+async function receive(wire){
+ let [body,sig]=await openBox(root,wire),[a,data]=JSON.parse(body),r=JSON.parse(a);
+ if(!r||r.from===me.id||typeof r.pk!=='string'||typeof r.ek!=='string'||r.pk.length!==87||r.ek.length!==87||typeof r.id!=='string'||!/^[\w-]{16}$/.test(r.id)||!Number.isSafeInteger(r.ts)||r.ts>tnow()+90000||r.ts<tnow()-(r.kind==='text'?86400000:60000))return;
+ if(r.from!==(await digest(r.pk+'.'+r.ek)).slice(0,22))return;
+ const pub=await sub.importKey('raw',un(r.pk),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+ if(!await sub.verify({name:'ECDSA',hash:'SHA-256'},pub,un(sig),enc(body)))return;
+ const who=r.from;
+ if(r.kind==='ack'&&!r.to){
+  if(!data||typeof data.id!=='string')return;
+  hosted=hosted.filter(x=>!(x.id===data.id&&x.to===who));
+  waiting=waiting.filter(x=>!(x.id===data.id&&x.to===who));persist();
+  let item=(inbox[who]||[]).find(x=>x.id===data.id&&x.mine);
+  if(item){if(item.status!=='دیده شد')item.status=data.view?'دیده شد':'رسید';if(selected===who)paint()}
+  return
+ }
+ if(r.kind==='text'&&r.to!==me.id&&!mother&&$('store').checked&&r.to&&wire.length<=20000&&!hosted.some(x=>x.id===r.id)&&hosted.reduce((a,x)=>a+x.wire.length,0)+wire.length<=500000){
+  hosted.push({wire,id:r.id,ts:r.ts,to:r.to});persist()
+ }
+ if(r.to&&r.to!==me.id)return;
+ if(r.kind==='text'&&acks.some(x=>x.id===r.id&&x.from===who)){await announce('ack','',{id:r.id,view:false});return}
+ if(seen.has(r.id)||seen.size>10000)return;seen.set(r.id,tnow());
+ if(!known[who]&&Object.keys(known).length>=150)return;
+ if(!known[who])known[who]={name:'کاربر',ek:r.ek,pk:r.pk,m:false};
+ let peer=known[who];
+ if(r.kind==='hi'&&!r.to){
+  if(typeof data.name!=='string'||typeof data.m!=='boolean'||r.ts<tnow()-34000||r.ts<=(peer.stamp||0))return;
+  const first=!fresh(who);peer.name=data.name.slice(0,24);peer.m=data.m;peer.stamp=r.ts;alive.set(who,tnow());keep();render();
+  if(!peer.m)pulses.set(who,{wire,ts:r.ts});if(first){announce();flush();forwardPresence(who)}return
+ }
+ if(r.kind==='bye'&&!r.to&&r.ts>(peer.stamp||0)){peer.stamp=r.ts;alive.delete(who);render();return}
+ if(!r.to||mother||peer.m)return;
+ let v=await openBox(await otherKey(who),data,a);
+ if(r.kind==='text'||r.kind==='file'){
+  if(r.kind==='text'&&(typeof v.text!=='string'||v.text.length>1800))return;
+  if(r.kind==='file'&&(typeof v.file!=='string'||v.file.length>400000))return;
+  let msg={id:r.id,text:String(v.text||'').slice(0,1800),file:v.file,ts:r.ts,mine:false,read:false};
+  add(who,msg);acks.push({id:r.id,from:who,ts:tnow()});acks=acks.slice(-500);persist();await announce('ack','',{id:r.id,view:false});readNow();return
+ }
+ if(r.kind==='draft'&&selected===who){
+  $('draft').textContent=v.text?'پیش‌نویس • '+String(v.text).slice(0,400):'';clearTimeout(remoteTimer);remoteTimer=setTimeout(()=>$('draft').textContent='',4500)
+ }
+ if(r.kind==='call')await signal(who,v)
+}
+function add(who,m){
+ let rows=inbox[who]||(inbox[who]=[]);rows.push(m);if(rows.length>100)rows.shift();
+ if(selected===who)paint();render()
+}
+function readNow(){
+ if(document.hidden||!selected||!$('board').classList.contains('talk'))return;
+ for(let x of inbox[selected]||[])if(!x.mine&&!x.read){x.read=true;announce('ack','',{id:x.id,view:true})}
+ render()
+}
+function text(tag,content){let t=document.createElement(tag);t.textContent=content;return t}
+function render(){
+ let n=mother?0:1,m=mother?1:0;
+ for(const id of alive.keys())if(fresh(id)){if(known[id]?.m)m++;else n++}
+ $('users').textContent=online?n:'–';$('moms').textContent=online?m:'–';
+ $('task').textContent=!online?'در انتظار اتصال':n>=10?(mother?'حضور توزیع‌شده':'آنتن موقت • فقط حضور'):mother?'آنتن مادر روشن است':'اعلام حضور فعال است';
+ $('path').textContent=online?(broker?'HiveMQ':'EMQX')+' • هر ۱۰ ثانیه':'بررسی دسترسی اینترنتی';
+ let list=$('peers');list.replaceChildren();
+ for(let id of Object.keys(known).sort((a,b)=>Number(fresh(b))-Number(fresh(a)))){
+  let p=known[id];if((p.m||mother)&&!fresh(id))continue;
+  let btn=document.createElement('button');btn.className='person'+(selected===id?' current':'')+(fresh(id)?'':' off');
+  let avatar=text('span',p.name[0]||'؟');avatar.className='avatar';
+  let title=text('div',p.name);title.className='grow';title.append(text('small',(p.m?'آنتن مادر':fresh(id)&&online?'آنلاین':'آفلاین')+' · '+id.slice(0,6)));
+  btn.append(avatar,title);let unseen=(inbox[id]||[]).filter(x=>!x.mine&&!x.read).length;
+  if(unseen)btn.append(text('i',unseen));btn.append(document.createElement('em'));
+  if(!p.m&&!mother)btn.onclick=()=>choose(id);else btn.disabled=true;
+  list.append(btn)
+ }
+ if(!list.children.length)list.append(text('small','منتظر دستگاه دیگر با همین کد…'));
+ let p=known[selected];
+ if(p){
+  $('nameLine').textContent=p.name;$('hint').textContent=(fresh(selected)&&online?'آنلاین':'آفلاین • متن تا ۲۴ ساعت در صف می‌ماند')+'  ·  '+selected.slice(0,10);
+  for(let id of ['video','voice','add'])$(id).disabled=!fresh(selected)||!online;
+  $('send').disabled=$('msg').disabled=false
+ }
+ $('diag').textContent='در صف ارسال '+waiting.length+' • امانت '+hosted.length+' • اعتبار ۲۴ ساعت';
+ $('who').textContent=nameMe+' · '+(me?.id||'').slice(0,10)
+}
+function choose(id){
+ if(selected!==id){$('msg').value='';$('draft').textContent=''}
+ selected=id;$('board').classList.add('talk');paint();readNow()
+}
+let downloads=[];
+function paint(){
+ let l=$('log');l.replaceChildren();for(let u of downloads)URL.revokeObjectURL(u);downloads=[];
+ for(let x of inbox[selected]||[]){
+  let b=document.createElement('div');b.className='bubble'+(x.mine?'':' other');
+  if(x.file){let a=text('a','دانلود '+x.text);a.download=x.text.replace(/[\\/]/g,'_');a.href=URL.createObjectURL(new Blob([un(x.file)],{type:'application/octet-stream'}));downloads.push(a.href);if(window.ChirgNative){a.onclick=e=>{e.preventDefault();ChirgNative.download(x.file)}}b.append(a)}
+  else b.append(text('span',x.text));
+  b.append(text('small',clock(x.ts)+(x.mine?'  •  '+x.status:'')));l.append(b)
+ }
+ l.scrollTop=l.scrollHeight
+}
+async function send(file){
+ if(!selected||mother||busy)return;
+ const id=selected,s=file?file.name:$('msg').value.trim();
+ if(!s)return;
+ if(file&&file.size>245760)return toast('حد پیوست ۲۴۰ کیلوبایت است');
+ if(!file&&waiting.length>=50)return toast('صف ۵۰ پیامی پر شده است');
+ busy=true;
+ try{
+  let v={text:s};if(file)v.file=b64(await file.arrayBuffer());
+  let x=await make(file?'file':'text',id,v);
+  if(!file){waiting.push(x);persist();$('msg').value=''}
+  const ok=write(x.wire);if(ok)sentAt.set(x.id,tnow());
+  add(id,{...v,mine:true,id:x.id,ts:tnow(),status:ok?'ارسال شد':file?'ناموفق':'در صف'});
+  if($('typing').checked)announce('draft',id,{text:''})
+ }catch{toast('ارسال ممکن نشد')}finally{busy=false}
+}
+$('send').onclick=()=>send();$('add').onclick=()=>$('chooser').click();$('chooser').onchange=e=>{if(e.target.files[0])send(e.target.files[0]);e.target.value=''};
+$('msg').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();send()}};
+$('msg').oninput=()=>{clearTimeout(send.t);let who=selected;send.t=setTimeout(()=>{if($('typing').checked&&selected===who&&fresh(who))announce('draft',who,{text:$('msg').value.slice(0,400)})},500)};
+$('back').onclick=()=>{$('board').classList.remove('talk');selected='';$('draft').textContent='';render()};
+function ice(){
+ let iceServers=[{urls:'stun:stun.l.google.com:19302'}];
+ const url=$('turn').value.trim();if(/^turns?:[a-z0-9.-]+:[0-9]{1,5}(\?transport=(udp|tcp))?$/i.test(url)&&$('tu').value&&$('tp').value)iceServers.push({urls:url,username:$('tu').value,credential:$('tp').value});
+ return {iceServers}
+}
+function ring(id,video,outgoing,num){
+ call={id,video,num,outgoing,candidates:[]};$('caller').textContent=known[id].name;
+ $('callInfo').textContent=(outgoing?'در حال برقراری':'درخواست')+' تماس '+(video?'تصویری':'صوتی');
+ $('answer').hidden=outgoing;$('videos').hidden=true;$('ring').showModal();
+ call.timer=setTimeout(()=>finish(true,'زمان تماس تمام شد'),50000)
+}
+function tell(msg){if(call)return announce('call',call.id,{num:call.num,...msg})}
+function dial(video){
+ if(!selected||call||!fresh(selected))return;
+ ring(selected,video,true,token());tell({cmd:'ring',video})
+}
+function finish(notify=true,why=''){
+ if(!call)return;
+ if(notify)tell({cmd:'end'});clearTimeout(call.timer);
+ let c=call;call=null;if(c.pc)c.pc.close();
+ if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;
+ $('local').srcObject=$('remote').srcObject=null;$('ring').close();if(why)toast(why)
+}
+async function prepare(c){
+ if(!navigator.mediaDevices?.getUserMedia)throw Error('media');
+ let tracks=await navigator.mediaDevices.getUserMedia({audio:true,video:c.video?{width:{ideal:640},height:{ideal:480},facingMode:'user'}:false});
+ if(call!==c){tracks.getTracks().forEach(t=>t.stop());throw Error('cancel')}
+ stream=tracks;$('local').srcObject=tracks;$('videos').hidden=!c.video;
+ let pc=c.pc=new RTCPeerConnection(ice());
+ for(let t of stream.getTracks())pc.addTrack(t,stream);
+ pc.onicecandidate=e=>{if(e.candidate&&call===c)tell({cmd:'ice',c:e.candidate.toJSON()})};
+ pc.ontrack=e=>{if(call===c){$('remote').srcObject=e.streams[0];$('remote').play().catch(()=>{})}};
+ pc.onconnectionstatechange=()=>{
+  if(call!==c)return;
+  if(pc.connectionState==='connected'){clearTimeout(c.timer);$('callInfo').textContent='تماس برقرار است'}
+  if(pc.connectionState==='failed')finish(true,'اتصال مستقیم ممکن نشد. سرویس TURN را بررسی کنید.')
+ };
+ return pc
+}
+async function answer(){
+ let c=call;if(!c||c.outgoing)return;
+ $('answer').hidden=true;$('callInfo').textContent='در حال اتصال…';
+ try{await prepare(c);if(call===c)await tell({cmd:'ready'})}catch{if(call===c)finish(true,'دسترسی به میکروفون یا دوربین ممکن نشد')}
+}
+async function signal(id,v){
+ if(!v||!/^[-\w]{16}$/.test(v.num))return;
+ if(v.cmd==='ring'){
+  if(call||document.hidden){await announce('call',id,{cmd:'end',num:v.num});return}
+  ring(id,v.video===true,false,v.num);return
+ }
+ let c=call;if(!c||c.id!==id||c.num!==v.num)return;
+ if(v.cmd==='end'){finish(false,'تماس پایان یافت');return}
+ try{
+  if(v.cmd==='ready'&&c.outgoing&&!c.pc){
+   $('callInfo').textContent='در حال اتصال…';let pc=await prepare(c);
+   await pc.setLocalDescription(await pc.createOffer());if(call===c)await tell({cmd:'sdp',d:pc.localDescription.toJSON()})
+  }else if(v.cmd==='ice'){
+   if(!c.pc?.remoteDescription){if(c.candidates.length<60)c.candidates.push(v.c)}
+   else await c.pc.addIceCandidate(v.c)
+  }else if(v.cmd==='sdp'&&c.pc&&v.d?.type===(c.outgoing?'answer':'offer')){
+   await c.pc.setRemoteDescription(v.d);
+   for(let cand of c.candidates)await c.pc.addIceCandidate(cand);c.candidates=[];
+   if(!c.outgoing){await c.pc.setLocalDescription(await c.pc.createAnswer());if(call===c)await tell({cmd:'sdp',d:c.pc.localDescription.toJSON()})}
+  }
+ }catch{if(call===c)finish(true,'ارتباط رسانه‌ای ناموفق بود')}
+}
+$('answer').onclick=answer;$('voice').onclick=()=>dial(false);$('video').onclick=()=>dial(true);$('hang').onclick=()=>finish();$('ring').oncancel=e=>{e.preventDefault();finish()};
+$('profile').onclick=()=>$('opts').showModal();$('done').onclick=()=>$('opts').close();
+$('forget').onclick=()=>{if(confirm('کلید این دستگاه و همهٔ صف‌ها پاک شوند؟ پیام‌های قدیمی دیگر قابل دریافت نیستند.')){for(let k of Object.keys(localStorage))if(k.startsWith('c2.'))localStorage.removeItem(k);if(window.ChirgNative)ChirgNative.stop();location.reload()}};
+$('store').onchange=()=>{if(!$('store').checked){hosted=[];persist()}save(key('store'),$('store').checked);render()};
+$('purge').onclick=()=>{hosted=[];persist();render()};
+$('exit').onclick=async()=>{
+ running=false;clearInterval(beat);clearTimeout(wake);finish();
+ if(online){await announce('bye','',{});link.send(Uint8Array.of(224,0))}
+ serial++;if(link)link.close();setStatus('قطع');if(window.ChirgNative)ChirgNative.stop();location.reload()
+};
+addEventListener('pagehide',()=>{if(link)link.close();finish(false)});
+addEventListener('online',()=>{if(running&&!online){clearTimeout(wake);connect()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){readNow();if(online)announce()}});
+async function directory(){
+ if(!running||countUsers()>=10||!window.ChirgNative)return;
+ try{
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),5500);
+  const r=await fetch('/directory.json',{signal:ctrl.signal,credentials:'omit',cache:'no-store'});
+  clearTimeout(timer);if(!r.ok)return;
+  const j=await r.json();if(j.app==='chirg'&&j.version===2){if(j.primary!=="broker.emqx.io"||j.threshold!==10)return;$('foot').textContent='چێرگ • ۲.۰ آزمایشی　 |　 فهرست درایو تأیید شد'}
+ }catch{}
+}
+$('go').onclick=async()=>{
+ if(busy||running)return;
+ nameMe=$('alias').value.trim().replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]/g,'');
+ group=$('code').value.toUpperCase().replace(/[-\s]/g,'');
+ if(!nameMe||group.length!==28||[...group].some(x=>!abc.includes(x))){$('warn').textContent='نام و کد ۲۸ حرفی گروه را وارد کنید.';return}
+ busy=true;$('go').disabled=true;
+ try{
+  topic='chirg/v2/'+(await digest('topic-'+group)).slice(0,32);
+  root=await sub.importKey('raw',await sub.digest('SHA-256',enc('room-'+group)),'AES-GCM',false,['encrypt','decrypt']);
+  let [a,pk]=await keys('ECDSA',['sign','verify']),[b,ek]=await keys('ECDH',['deriveBits']);sk=a;dh=b;me={pk,ek,id:(await digest(pk+'.'+ek)).slice(0,22)};
+  save('login',{name:nameMe,code:group.match(/.{4}/g).join('-')});
+  known=read(key('peers'),{});waiting=read(key('out'),[]);acks=read(key('acks'),[]);$('store').checked=!mother&&read(key('store'),false);
+  hosted=$('store').checked?read(key('relay'),[]):[];clean();persist();
+  $('join').hidden=true;$('board').hidden=$('profile').hidden=false;running=true;
+  if(window.ChirgNative)ChirgNative.start();
+  connect();setTimeout(directory,4500);setInterval(directory,600000);
+  setInterval(()=>{clean();if(running){render();persist()}},5000)
+ }catch(e){$('warn').textContent='ذخیرهٔ هویت یا اتصال ممکن نشد. مرورگر به‌روز و فضای ذخیره‌سازی را بررسی کنید.';console.error(e.name)}
+ finally{busy=false;$('go').disabled=false}
+};
+</script></body></html>
