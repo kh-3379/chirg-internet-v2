@@ -21,10 +21,8 @@ async function check(){
  if(locked)return;locked=true;
  try{
   note('بررسی به‌روزرسانی…');
-  let changes,next=chosen;
-  if(window.ChirgNative){
-   try{changes=await get('drive22.json')}catch{changes=await get('updates22.json')}
-  }else changes=await get('updates22.json');
+  async function load(path){
+  let next=chosen,changes=await get(path);
   if(!Array.isArray(changes)||!changes.length)throw Error();
   for(let patch of changes){
    if(patch.v<=next.v)continue;
@@ -41,6 +39,10 @@ async function check(){
    next={v:patch.v,code:out.join('\n'),sig:patch.sig};
    if(!await valid(next))throw Error()
   }
+  return next
+  }
+  let results=await Promise.all((window.ChirgNative?['drive22.json','updates22.json']:['updates22.json']).map(path=>load(path).catch(()=>null)));
+  let next=results.filter(Boolean).sort((a,b)=>b.v-a.v)[0];if(!next)throw Error();
   if(next.v>chosen.v){
    let saved=remember(next);
    if(!opened){chosen=next;window.releaseVersion='۲.۲.'+(next.v-20200).toLocaleString('fa-IR',{useGrouping:false});note('تغییرات امضاشده اعمال شد')}
@@ -51,11 +53,11 @@ async function check(){
 try{
  key=await crypto.subtle.importKey('spki',un('MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOOw2whvCd4wMShXpHNCKlRW2R8oRdcinNRQ6oGn97SKovGAcduPgGTH9GmE4MKGgVZ7UjTrytSyF3OV8TB5Mjg=='),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
  try{let q=JSON.parse(localStorage.getItem(cache));if(await valid(q))base=q}catch{}
- if(!base){base=bundled||await get('base22.json');if(!await valid(base))throw Error();remember(base)}
+ if(!base||(bundled&&base.v<bundled.v)){base=bundled||await get('base22.json');if(!await valid(base))throw Error();remember(base)}
  chosen=base;window.releaseVersion='۲.۲.'+(base.v-20200).toLocaleString('fa-IR',{useGrouping:false});
  window.checkRelease=check;
  await Promise.race([check(),new Promise(r=>setTimeout(r,1800))]);
- opened=true;document.open();document.write(chosen.code);document.close();
+ opened=true;window.activeBuild=chosen.v;document.open();document.write(chosen.code);document.close();
  setInterval(check,21600000)
 }catch{document.getElementById('phase').textContent='نسخهٔ معتبر بارگیری نشد. اینترنت و به‌روز بودن مرورگر را بررسی کنید.'}
 })();
